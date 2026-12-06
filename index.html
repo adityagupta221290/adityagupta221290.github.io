@@ -1,117 +1,369 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aditya Gupta — Senior Technical Business Analyst</title>
-<meta name="description" content="Aditya Gupta — Senior Technical Business Analyst with 13+ years across Investment Banking, Credit & Market Risk and Insurance. Azure Databricks, SQL, Python, PySpark, Medallion architecture, FINMA & Basel III.">
-<style>
-:root{--bg:#ffffff;--surface:#f4f6fb;--text:#0f172a;--muted:#5b6475;--accent:#1e40af;--line:#e2e6ef}
-@media (prefers-color-scheme:dark){:root{--bg:#0b1020;--surface:#131a2e;--text:#e8ecf6;--muted:#9aa4bb;--accent:#7da2ff;--line:#243050}}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
-a{color:var(--accent);text-decoration:none}
-.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
-nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
-nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
-nav b{font-size:17px}nav .links a{margin-left:20px;color:var(--muted);font-size:14px}
-nav .links a:hover{color:var(--accent)}
-.hero{padding:72px 0 48px}
-.tag{color:var(--accent);font-weight:600;font-size:14px}
-h1{font-size:clamp(36px,7vw,56px);margin:6px 0 12px;line-height:1.1}
-.lead{color:var(--muted);max-width:680px;font-size:18px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
-.chip{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px}
-.btns a{display:inline-block;margin:6px 8px 0 0;padding:9px 18px;border-radius:8px;border:1px solid var(--accent);font-weight:600;font-size:14px}
-.btns a.p{background:var(--accent);color:var(--bg)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:12px 0 8px}
-.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px}
-.stat b{display:block;font-size:32px;color:var(--accent)}.stat span{font-size:13px;color:var(--muted)}
-section{padding:52px 0;border-top:1px solid var(--line)}
-.eyebrow{color:var(--accent);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.08em}
-h2{font-size:30px;margin:4px 0 20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
-.card h3{margin:2px 0 4px;font-size:19px}.card small{color:var(--muted)}
-ul{padding-left:18px;margin:10px 0 0}li{margin-bottom:6px}
-.skill h4{margin:0 0 8px;font-size:15px}
-.skill span{display:inline-block;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:2px 9px;margin:0 6px 6px 0;font-size:13px}
-.job{border-left:3px solid var(--accent);padding:0 0 18px 18px;margin-left:4px}
-.job h3{margin:0;font-size:18px}.job .m{color:var(--muted);font-size:14px}
-footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px;text-align:center}
-.contact{text-align:center}
-@media(max-width:640px){nav .links a{margin-left:12px;font-size:13px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Aditya Gupta is a Senior Technical Business Analyst with 13+ years of experience across investment banking, credit and market risk, healthcare, and insurance.">
+  <title>Aditya Gupta — Senior Technical Business Analyst</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1020;
+      --bg-deep: #080c16;
+      --panel: #121a2b;
+      --panel-hover: #172238;
+      --line: #25334b;
+      --text: #edf3ff;
+      --muted: #9aa8be;
+      --cyan: #66d9ef;
+      --violet: #a78bfa;
+      --mint: #72e0bd;
+      --display: 'Space Grotesk', sans-serif;
+      --body: 'DM Sans', sans-serif;
+      --mono: 'DM Mono', monospace;
+      --content: 1160px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.7 var(--body); overflow-x: hidden; }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px; }
+    ::selection { background: var(--cyan); color: var(--bg); }
+    .skip-link { position: fixed; top: -60px; left: 16px; z-index: 20; padding: 10px 14px; background: var(--cyan); color: var(--bg); border-radius: 8px; }
+    .skip-link:focus { top: 12px; }
+    .container { width: min(var(--content), calc(100% - 48px)); margin-inline: auto; }
+    .topbar { position: fixed; z-index: 10; inset: 0 0 auto; border-bottom: 1px solid transparent; transition: background .25s, border-color .25s; }
+    .topbar.scrolled { background: rgb(11 16 32 / 88%); backdrop-filter: blur(16px); border-color: var(--line); }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { font: 700 1.15rem var(--display); letter-spacing: -.04em; white-space: nowrap; }
+    .brand span { color: var(--cyan); }
+    .nav-links { display: flex; align-items: center; gap: clamp(16px, 3vw, 36px); color: var(--muted); font-size: .9rem; }
+    .nav-links a { transition: color .2s; }
+    .nav-links a:hover { color: var(--cyan); }
+    .nav-cta { color: var(--cyan) !important; border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; }
+
+    .hero { min-height: 760px; min-height: min(900px, 100svh); position: relative; display: grid; align-items: center; padding: 130px 0 90px; isolation: isolate; overflow: hidden; }
+    .hero::before { content: ''; position: absolute; z-index: -2; inset: 0; background: radial-gradient(ellipse at 75% 34%, rgb(83 95 190 / 17%), transparent 34%), radial-gradient(ellipse at 18% 72%, rgb(49 182 203 / 10%), transparent 38%); }
+    #particles { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: .48; }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(280px, .7fr); gap: clamp(42px, 8vw, 110px); align-items: center; }
+    .availability { display: inline-flex; align-items: center; gap: 10px; padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px; background: rgb(18 26 43 / 70%); color: var(--muted); font: .75rem var(--mono); letter-spacing: .02em; }
+    .availability i { width: 7px; height: 7px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 14px rgb(114 224 189 / 75%); }
+    h1, h2, h3, h4 { font-family: var(--display); line-height: 1.15; letter-spacing: -.035em; }
+    h1 { max-width: 760px; margin: 24px 0 20px; font-size: clamp(3rem, 7.6vw, 6rem); }
+    h1 .gradient { color: var(--cyan); background: linear-gradient(100deg, var(--cyan), var(--violet)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+    .hero-copy { max-width: 690px; color: var(--muted); font-size: clamp(1.02rem, 1.6vw, 1.2rem); }
+    .hero-copy strong { color: var(--text); font-weight: 600; }
+    .eyebrow { display: flex; align-items: center; gap: 11px; margin-bottom: 16px; color: var(--cyan); font: .73rem var(--mono); letter-spacing: .14em; text-transform: uppercase; }
+    .eyebrow::before { content: ''; width: 25px; height: 1px; background: currentColor; }
+    .pills { display: flex; flex-wrap: wrap; gap: 9px; margin: 28px 0 34px; }
+    .pill { border: 1px solid var(--line); background: rgb(18 26 43 / 78%); color: #c5d0e1; border-radius: 999px; padding: 6px 12px; font: .72rem var(--mono); }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .button { display: inline-flex; justify-content: center; align-items: center; gap: 9px; min-height: 48px; padding: 11px 18px; border: 1px solid var(--line); border-radius: 9px; font-size: .9rem; font-weight: 700; transition: transform .2s, border-color .2s, background .2s, box-shadow .2s; }
+    .button:hover { transform: translateY(-2px); border-color: var(--cyan); }
+    .button.primary { border-color: var(--cyan); background: var(--cyan); color: var(--bg-deep); }
+    .button.primary:hover { box-shadow: 0 8px 30px rgb(102 217 239 / 22%); }
+    .button svg { width: 16px; height: 16px; }
+    .profile-panel { position: relative; padding: 25px; border: 1px solid #30415d; border-radius: 18px; background: linear-gradient(145deg, rgb(22 33 54 / 93%), rgb(12 19 34 / 94%)); box-shadow: 0 24px 90px rgb(0 0 0 / 28%); }
+    .profile-panel::before { content: ''; position: absolute; inset: -1px; z-index: -1; border-radius: inherit; background: linear-gradient(140deg, rgb(102 217 239 / 50%), transparent 35%, rgb(167 139 250 / 32%)); filter: blur(18px); opacity: .42; }
+    .panel-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 27px; color: var(--muted); font: .7rem var(--mono); }
+    .panel-dots { display: flex; gap: 5px; }
+    .panel-dots i { display: block; width: 7px; height: 7px; border-radius: 50%; background: #44516a; }
+    .panel-dots i:first-child { background: #fa7580; }.panel-dots i:nth-child(2) { background: #f3c86b; }.panel-dots i:nth-child(3) { background: var(--mint); }
+    .initials { display: grid; place-items: center; width: 82px; height: 82px; margin-bottom: 18px; border: 1px solid rgb(102 217 239 / 32%); border-radius: 22px; background: linear-gradient(140deg, rgb(102 217 239 / 18%), rgb(167 139 250 / 20%)); color: var(--cyan); font: 600 1.9rem var(--display); }
+    .profile-panel h2 { margin: 0 0 3px; font-size: 1.35rem; }
+    .profile-role { color: var(--cyan); font: .75rem var(--mono); }
+    .profile-location { margin: 8px 0 20px; color: var(--muted); font-size: .86rem; }
+    .panel-row { display: flex; justify-content: space-between; gap: 15px; padding: 11px 0; border-top: 1px solid var(--line); font-size: .78rem; }
+    .panel-row span:first-child { color: var(--muted); }.panel-row span:last-child { color: #d7e2f2; text-align: right; }
+    .scroll-cue { position: absolute; bottom: 25px; left: max(24px, calc((100vw - var(--content)) / 2)); color: var(--muted); font: .68rem var(--mono); letter-spacing: .16em; text-transform: uppercase; }
+    .scroll-cue::after { content: ''; display: inline-block; width: 40px; height: 1px; margin: 0 0 3px 12px; background: var(--cyan); }
+
+    .stats { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; padding: 0 0 35px; }
+    .stat { min-height: 145px; padding: 23px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); transition: transform .2s, border-color .2s; }
+    .stat:hover { transform: translateY(-4px); border-color: #4a6781; }
+    .stat strong { display: block; color: var(--cyan); font: 700 clamp(1.8rem, 3vw, 2.4rem)/1.2 var(--display); }
+    .stat p { margin: 10px 0 0; color: var(--muted); font-size: .8rem; line-height: 1.5; }
+    section.content-section { padding: 112px 0; border-top: 1px solid rgb(37 51 75 / 72%); scroll-margin-top: 72px; }
+    .section-heading { max-width: 670px; margin-bottom: 48px; }
+    .section-heading h2 { margin: 0 0 13px; font-size: clamp(2rem, 4vw, 3rem); }
+    .section-heading p { margin: 0; color: var(--muted); }
+    .about-grid { display: grid; grid-template-columns: 1.35fr .65fr; gap: 70px; align-items: start; }
+    .about-copy p { margin: 0 0 18px; color: #c0cbdb; }
+    .about-copy strong { color: var(--text); }
+    .impact-list { display: grid; gap: 12px; margin-top: 26px; }
+    .impact { display: flex; gap: 14px; align-items: baseline; color: var(--muted); font-size: .9rem; }
+    .impact b { min-width: 60px; color: var(--cyan); font: .85rem var(--mono); }
+    .focus-card { position: sticky; top: 105px; padding: 25px; border: 1px solid var(--line); border-radius: 15px; background: var(--panel); }
+    .focus-card .eyebrow { margin-bottom: 12px; font-size: .66rem; }
+    .focus-card h3 { margin: 0 0 8px; font-size: 1.15rem; }
+    .focus-card p { margin: 0 0 20px; color: var(--muted); font-size: .85rem; }
+    .focus-item { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-top: 1px solid var(--line); font-size: .78rem; }
+    .focus-item span:first-child { color: var(--muted); }.focus-item span:last-child { text-align: right; }
+
+    .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .project-card { position: relative; display: flex; flex-direction: column; min-height: 315px; padding: 26px; border: 1px solid var(--line); border-radius: 15px; background: var(--panel); transition: transform .25s, border-color .25s, background .25s; }
+    .project-card:hover { transform: translateY(-4px); border-color: #4a6781; background: var(--panel-hover); }
+    .project-type { color: var(--cyan); font: .68rem var(--mono); letter-spacing: .09em; text-transform: uppercase; }
+    .project-card h3 { margin: 12px 0 10px; font-size: 1.3rem; }
+    .project-card p { margin: 0 0 15px; color: var(--muted); font-size: .9rem; }
+    .project-card ul { display: grid; gap: 7px; margin: 0 0 20px; padding: 0; list-style: none; }
+    .project-card li { position: relative; padding-left: 17px; color: #c0cbdb; font-size: .83rem; }
+    .project-card li::before { content: ''; position: absolute; top: .7em; left: 0; width: 5px; height: 5px; border-radius: 50%; background: var(--violet); }
+    .project-foot { margin-top: auto; padding-top: 13px; border-top: 1px solid var(--line); color: var(--muted); font: .68rem var(--mono); }
+
+    .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .skill-card { padding: 23px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); transition: border-color .2s, transform .2s; }
+    .skill-card:hover { transform: translateY(-3px); border-color: #4a6781; }
+    .skill-card h3 { margin: 0 0 15px; font-size: 1rem; }
+    .skill-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .skill-tags span { padding: 4px 8px; border: 1px solid #2a3a53; border-radius: 6px; color: #b7c5d9; font: .67rem var(--mono); }
+
+    .timeline { position: relative; max-width: 850px; margin: 0 auto; padding-left: 34px; }
+    .timeline::before { content: ''; position: absolute; top: 8px; bottom: 8px; left: 5px; width: 1px; background: linear-gradient(var(--cyan), var(--line)); }
+    .job { position: relative; padding: 0 0 42px; }
+    .job:last-child { padding-bottom: 0; }
+    .job::before { content: ''; position: absolute; top: 6px; left: -34px; width: 12px; height: 12px; border: 2px solid var(--cyan); border-radius: 50%; background: var(--bg); box-shadow: 0 0 0 5px rgb(102 217 239 / 9%); }
+    .job h3 { margin: 0 0 6px; font-size: 1.15rem; }
+    .job-meta { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-bottom: 12px; font-size: .78rem; }
+    .job-meta strong { color: var(--cyan); font-weight: 600; }.job-meta span { color: var(--muted); font-family: var(--mono); }
+    .job ul { display: grid; gap: 5px; margin: 0; padding: 0; list-style: none; }
+    .job li { position: relative; padding-left: 16px; color: #b8c5d6; font-size: .87rem; }
+    .job li::before { content: ''; position: absolute; top: .72em; left: 0; width: 5px; height: 5px; border-radius: 50%; background: var(--violet); }
+    .certifications { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 48px; }
+    .certifications span { padding: 7px 11px; border: 1px solid var(--line); border-radius: 7px; color: #bcc9da; font-size: .76rem; }
+
+    .contact-card { position: relative; overflow: hidden; max-width: 900px; margin: 0 auto; padding: clamp(35px, 7vw, 75px); border: 1px solid #30415d; border-radius: 20px; background: radial-gradient(ellipse at 50% 0, rgb(102 217 239 / 10%), transparent 57%), var(--panel); text-align: center; }
+    .contact-card .eyebrow { justify-content: center; }
+    .contact-card h2 { margin: 0 0 14px; font-size: clamp(2rem, 4.5vw, 3.3rem); }
+    .contact-card p { max-width: 580px; margin: 0 auto 28px; color: var(--muted); }
+    .contact-card .actions { justify-content: center; }
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 28px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .78rem; }
+    footer a:hover { color: var(--cyan); }
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .65s ease, transform .65s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(250px, .75fr); gap: 34px; }
+      .about-grid { grid-template-columns: 1fr; gap: 30px; }
+      .focus-card { position: static; }
+      .skills-grid { grid-template-columns: repeat(2, 1fr); }
+      .stats { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .container { width: min(var(--content), calc(100% - 34px)); }
+      .nav { min-height: 68px; align-items: flex-start; flex-direction: column; justify-content: center; gap: 2px; padding: 9px 0; }
+      .brand { font-size: 1rem; }
+      .nav-links { width: 100%; gap: 17px; overflow-x: auto; padding: 3px 0; font-size: .74rem; white-space: nowrap; scrollbar-width: none; }
+      .nav-links::-webkit-scrollbar { display: none; }
+      .nav-cta { padding: 2px 7px; }
+      .hero { min-height: auto; padding: 145px 0 76px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+      h1 { font-size: clamp(3rem, 14vw, 4.8rem); }
+      .profile-panel { max-width: 420px; }
+      .scroll-cue { display: none; }
+      .stats { gap: 10px; padding-bottom: 15px; }
+      .stat { min-height: 132px; padding: 17px; }
+      section.content-section { padding: 78px 0; }
+      .section-heading { margin-bottom: 32px; }
+      .project-grid, .skills-grid { grid-template-columns: 1fr; }
+      .project-card { min-height: 0; }
+      .certifications { margin-top: 35px; }
+      footer { flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      #particles { display: none; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Aditya.Gupta</b>
-<div class="links"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="topbar" id="topbar">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Aditya Gupta home">Aditya<span>.</span>Gupta</a>
+      <div class="nav-links">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a class="nav-cta" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
 
-<header class="hero"><div class="wrap">
-<div class="tag">Senior Technical Business Analyst · Dublin, Ireland · Irish CSEP (full work rights)</div>
-<h1>Aditya Gupta</h1>
-<p class="lead">13+ years turning regulatory, risk and business requirements into build-ready specifications across Investment Banking, Credit &amp; Market Risk, Healthcare and Insurance, including 8+ years at UBS.</p>
-<div class="chips"><span class="chip">BRD · FRD · BSR to SRS</span><span class="chip">SQL · Python · PySpark</span><span class="chip">Azure Databricks</span><span class="chip">Medallion Architecture</span><span class="chip">FINMA · Basel III</span><span class="chip">Agile 2.0 PODs</span></div>
-<div class="btns"><a class="p" href="Aditya_Gupta_Senior_Technical_BA_011226.pdf">Download Resume</a><a href="https://linkedin.com/in/aditya-gupta-41675160">LinkedIn</a><a href="mailto:adityagupta221290@gmail.com">Email Me</a></div>
-<div class="stats">
-<div class="stat"><b>13+</b><span>Years across BFSI, risk and insurance delivery</span></div>
-<div class="stat"><b>70%+</b><span>Reduction in additional model execution cost through application cost analysis</span></div>
-<div class="stat"><b>~90%</b><span>Of business requirements translated into software specifications on the Medallion platform</span></div>
-<div class="stat"><b>8+ yrs</b><span>At UBS in Credit &amp; Market Risk</span></div>
-</div></div></header>
+  <main id="main">
+    <header class="hero" id="top">
+      <canvas id="particles" aria-hidden="true"></canvas>
+      <div class="hero-grid container">
+        <div>
+          <div class="availability"><i></i> SENIOR TECHNICAL BUSINESS ANALYST <span>·</span> DUBLIN, IRELAND</div>
+          <h1>Aditya <span class="gradient">Gupta</span></h1>
+          <p class="hero-copy">I turn complex <strong>risk, regulatory and business needs</strong> into clear, build-ready data products—with 13+ years across investment banking, credit and market risk, healthcare and insurance, including 8+ years at UBS.</p>
+          <div class="pills"><span class="pill">BRD · FRD · BSR to SRS</span><span class="pill">SQL · Python · PySpark</span><span class="pill">Azure Databricks</span><span class="pill">Medallion Architecture</span><span class="pill">FINMA · Basel III</span></div>
+          <div class="actions">
+            <a class="button primary" href="Aditya_Gupta_Senior_Technical_BA_011226.pdf">Download resume <span aria-hidden="true">↗</span></a>
+            <a class="button" href="https://linkedin.com/in/aditya-gupta-41675160" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="button" href="mailto:adityagupta221290@gmail.com">Email me</a>
+          </div>
+        </div>
+        <aside class="profile-panel" aria-label="Professional profile">
+          <div class="panel-top"><span class="panel-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>PROFILE / 2026</span></div>
+          <div class="initials" aria-hidden="true">AG</div>
+          <h2>Aditya Gupta</h2>
+          <div class="profile-role">TECHNICAL BUSINESS ANALYST</div>
+          <p class="profile-location">Dublin, Ireland · Irish CSEP</p>
+          <div class="panel-row"><span>Focus</span><span>Risk · Data · Regulation</span></div>
+          <div class="panel-row"><span>Platform</span><span>Azure Databricks</span></div>
+          <div class="panel-row"><span>Work rights</span><span>Ireland · Full work rights</span></div>
+        </aside>
+      </div>
+      <div class="scroll-cue">Scroll to explore</div>
+    </header>
 
-<section id="about"><div class="wrap">
-<div class="eyebrow">About</div><h2>The bridge between risk, data and engineering</h2>
-<p>I pair structured requirements engineering with hands-on technical skills. I write the SQL to validate the data behind a requirement, trace lineage through Azure Databricks and PySpark pipelines, and keep every change auditable through release. My background in QA and test automation means I specify for testability from day one.</p>
-<p>Recently I have been using GitHub Copilot and LLM/GenAI workflows to speed up requirement refinement, edge-case test design and root-cause data triage, while keeping full regulatory traceability.</p>
-</div></section>
+    <div class="stats container" aria-label="Career highlights">
+      <article class="stat reveal"><strong>13+</strong><p>Years across BFSI, risk and insurance delivery</p></article>
+      <article class="stat reveal"><strong>70%+</strong><p>Lower additional model execution costs through analysis</p></article>
+      <article class="stat reveal"><strong>~90%</strong><p>Business requirements translated into software specifications</p></article>
+      <article class="stat reveal"><strong>8+ yrs</strong><p>Building expertise in Credit &amp; Market Risk at UBS</p></article>
+    </div>
 
-<section id="projects"><div class="wrap">
-<div class="eyebrow">Work</div><h2>Featured Delivery</h2>
-<div class="grid">
-<div class="card"><small>Medallion Architecture · UBS</small><h3>Model Run Config &amp; Credit Watchlist</h3>
-<ul><li>Owned requirements for multiple front-end and reporting applications on a Medallion data platform</li><li>Translated ~90% of business requirements into software specifications</li><li>Walked the Tech team through each spec and delivered all agreed changes</li></ul></div>
-<div class="card"><small>Cost Optimisation · UBS</small><h3>Model Execution Cost Analytics</h3>
-<ul><li>Defined business and technical requirements to aggregate model execution cost</li><li>Specified UI changes and workflow requirements</li><li>Enabled cost-shredding analysis that helped cut additional execution cost by over 70%</li></ul></div>
-<div class="card"><small>Regulatory Reporting · UBS</small><h3>FINMA &amp; Basel III Requirements</h3>
-<ul><li>Converted reporting-team BSR into detailed SRS</li><li>Ran demo and MVP sessions with Tech and Business teams</li><li>Confirmed a shared understanding of the business ask before build</li></ul></div>
-<div class="card"><small>Cloud Migration · UBS</small><h3>On-Premise to Azure Lakehouse</h3>
-<ul><li>Authored Source-to-Target Mappings, ETL rules and reconciliation checks</li><li>Protected downstream risk reporting during migration</li><li>Led SQL reconciliation and UAT sign-off</li></ul></div>
-</div></div></section>
+    <section class="content-section" id="about">
+      <div class="container">
+        <div class="section-heading reveal"><div class="eyebrow">About</div><h2>The bridge between risk, data and engineering</h2><p>Structured requirements thinking, practical data skills and quality-minded delivery.</p></div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>I pair requirements engineering with hands-on technical skills. I use <strong>SQL to validate data</strong>, trace lineage through Azure Databricks and PySpark pipelines, and keep changes auditable from discovery through release.</p>
+            <p>My background in QA and test automation means I design requirements for testability from day one. I work closely with business and engineering teams to make complex asks understandable, measurable and ready to build.</p>
+            <p>I also use GitHub Copilot and LLM/GenAI workflows to support requirement refinement, edge-case test design and root-cause data triage—while preserving regulatory traceability.</p>
+            <div class="impact-list">
+              <div class="impact"><b>−70%+</b><span>Additional model execution cost through cost analytics</span></div>
+              <div class="impact"><b>~90%</b><span>Business asks translated to software specifications</span></div>
+              <div class="impact"><b>8+ yrs</b><span>Experience delivering Credit &amp; Market Risk work at UBS</span></div>
+            </div>
+          </div>
+          <aside class="focus-card reveal">
+            <div class="eyebrow">At a glance</div><h3>Business analysis, with a data lens.</h3><p>Connecting requirements, data and delivery teams across regulated environments.</p>
+            <div class="focus-item"><span>Location</span><span>Dublin, Ireland</span></div>
+            <div class="focus-item"><span>Domain</span><span>Credit &amp; Market Risk</span></div>
+            <div class="focus-item"><span>Cloud</span><span>Azure · Databricks</span></div>
+            <div class="focus-item"><span>Approach</span><span>Agile · Audit-ready</span></div>
+          </aside>
+        </div>
+      </div>
+    </section>
 
-<section id="skills"><div class="wrap">
-<div class="eyebrow">Toolkit</div><h2>Core Skills</h2>
-<div class="grid">
-<div class="card skill"><h4>Business Analysis</h4><span>BRD/FRD</span><span>BSR to SRS</span><span>User Stories</span><span>BDD Criteria</span><span>UAT</span><span>Backlog Prioritisation</span></div>
-<div class="card skill"><h4>Data &amp; Cloud</h4><span>SQL</span><span>Python</span><span>PySpark</span><span>Azure Databricks</span><span>Medallion</span><span>STTM</span><span>Data Lineage</span></div>
-<div class="card skill"><h4>Domains</h4><span>Credit &amp; Market Risk</span><span>FINMA</span><span>Basel III</span><span>Cash-Flow Modelling</span><span>P&amp;C Insurance</span></div>
-<div class="card skill"><h4>AI-Augmented BA</h4><span>GitHub Copilot</span><span>LLM/GenAI</span><span>MCP</span><span>OpenAI Agents</span></div>
-<div class="card skill"><h4>Quality &amp; APIs</h4><span>Tosca</span><span>Selenium</span><span>Cucumber</span><span>Postman</span><span>SoapUI</span><span>HP ALM</span></div>
-<div class="card skill"><h4>Delivery</h4><span>Jira</span><span>Confluence</span><span>GitHub/GitLab</span><span>Azure DevOps</span><span>Jenkins</span><span>Agile 2.0</span></div>
-</div></div></section>
+    <section class="content-section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal"><div class="eyebrow">Selected work</div><h2>Turning complex asks into shipped change</h2><p>Representative delivery across risk platforms, regulatory reporting, optimisation and cloud migration.</p></div>
+        <div class="project-grid">
+          <article class="project-card reveal"><div class="project-type">Medallion Architecture · UBS</div><h3>Model Run Config &amp; Credit Watchlist</h3><p>Requirements ownership for front-end and reporting applications on a Medallion data platform.</p><ul><li>Translated ~90% of business requirements into software specifications</li><li>Walked engineering through specifications and delivered agreed changes</li></ul><div class="project-foot">REQUIREMENTS · DATA PRODUCTS · DELIVERY</div></article>
+          <article class="project-card reveal"><div class="project-type">Cost Optimisation · UBS</div><h3>Model Execution Cost Analytics</h3><p>Defined the data aggregation, UI and workflow requirements to make execution costs actionable.</p><ul><li>Enabled cost-shredding analysis across model execution</li><li>Helped reduce additional execution costs by over 70%</li></ul><div class="project-foot">COST ANALYSIS · WORKFLOW · IMPACT</div></article>
+          <article class="project-card reveal"><div class="project-type">Regulatory Reporting · UBS</div><h3>FINMA &amp; Basel III Requirements</h3><p>Converted reporting requirements into clear, reviewable software specifications for delivery.</p><ul><li>Translated reporting-team BSR into detailed SRS</li><li>Facilitated demo and MVP sessions with technology and business teams</li></ul><div class="project-foot">FINMA · BASEL III · TRACEABILITY</div></article>
+          <article class="project-card reveal"><div class="project-type">Cloud Migration · UBS</div><h3>On-premise to Azure Lakehouse</h3><p>Supported migration of risk data while protecting downstream reporting and reconciliation.</p><ul><li>Authored source-to-target mappings and ETL rules</li><li>Led SQL reconciliation and UAT sign-off</li></ul><div class="project-foot">AZURE · STTM · RECONCILIATION</div></article>
+        </div>
+      </div>
+    </section>
 
-<section id="experience"><div class="wrap">
-<div class="eyebrow">Journey</div><h2>Experience</h2>
-<div class="job"><h3>Senior Technical Business Analyst — UBS</h3><div class="m">Aug 2024 – Present · Zurich</div>
-<ul><li>Medallion-architecture applications: Model Run Config, Credit Watchlist</li><li>Cost analytics that reduced additional execution cost by over 70%</li><li>FINMA and Basel III BSR to SRS, with demo and MVP sessions</li><li>Agile 2.0 POD backlog ownership and AI-assisted, audit-traceable delivery</li></ul></div>
-<div class="job"><h3>Technical Business Analyst — UBS</h3><div class="m">Jan 2021 – Jul 2024 · London</div>
-<ul><li>STTM, ETL rules and reconciliation for Azure cloud migration</li><li>Technical discovery workshops; SQL reconciliation and UAT governance</li></ul></div>
-<div class="job"><h3>Quality Assurance Specialist, Credit Risk — UBS</h3><div class="m">Nov 2018 – Jan 2021 · Zurich</div>
-<ul><li>Statistical credit risk model and PySpark QA on Azure Databricks</li><li>Selenium regression suites and Jenkins/Azure DevOps quality gates</li></ul></div>
-<div class="job"><h3>Test Analyst — Infosys</h3><div class="m">Nov 2015 – Jun 2018 · Pune</div>
-<ul><li>BFSI and insurance backend validation with SQL and Toad; HP ALM/UFT defect governance</li></ul></div>
-<div class="job"><h3>Associate Professional, Product Test — DXC Technology</h3><div class="m">Nov 2013 – Nov 2015 · India</div>
-<ul><li>US Workers’ Compensation insurance validation from SRS to test plans and SQL checks</li></ul></div>
-<h2 style="margin-top:28px">Certifications</h2>
-<p>Databricks Generative AI Fundamentals · Databricks Lakehouse Fundamentals · Azure Fundamentals AZ-900 · MCP Mastery · GitHub Copilot Productivity · Tricentis Tosca AS1/AS2 · ISTQB Certified Tester · Certified Business Analyst</p>
-</div></section>
+    <section class="content-section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal"><div class="eyebrow">Toolkit</div><h2>Skills for the whole delivery lifecycle</h2></div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><h3>Business Analysis</h3><div class="skill-tags"><span>BRD / FRD</span><span>BSR to SRS</span><span>User Stories</span><span>BDD Criteria</span><span>Backlog Prioritisation</span><span>UAT</span></div></article>
+          <article class="skill-card reveal"><h3>Data &amp; Cloud</h3><div class="skill-tags"><span>SQL</span><span>Python</span><span>PySpark</span><span>Azure Databricks</span><span>Medallion</span><span>STTM</span><span>Data Lineage</span></div></article>
+          <article class="skill-card reveal"><h3>Risk &amp; Domains</h3><div class="skill-tags"><span>Credit Risk</span><span>Market Risk</span><span>FINMA</span><span>Basel III</span><span>Cash-Flow Modelling</span><span>P&amp;C Insurance</span></div></article>
+          <article class="skill-card reveal"><h3>Quality &amp; APIs</h3><div class="skill-tags"><span>Tosca</span><span>Selenium</span><span>Cucumber</span><span>Postman</span><span>SoapUI</span><span>HP ALM</span></div></article>
+          <article class="skill-card reveal"><h3>AI-augmented BA</h3><div class="skill-tags"><span>GitHub Copilot</span><span>LLM / GenAI</span><span>MCP</span><span>OpenAI Agents</span></div></article>
+          <article class="skill-card reveal"><h3>Ways of Working</h3><div class="skill-tags"><span>Agile 2.0</span><span>Jira</span><span>Confluence</span><span>Azure DevOps</span><span>GitHub / GitLab</span><span>Jenkins</span></div></article>
+        </div>
+      </div>
+    </section>
 
-<section id="contact"><div class="wrap contact">
-<div class="eyebrow">Get in touch</div><h2>Let’s build something worth shipping.</h2>
-<p class="lead" style="margin:0 auto 16px">Open to Senior Business Analyst and Technical BA opportunities in data, risk and regulatory change.</p>
-<div class="btns"><a class="p" href="mailto:adityagupta221290@gmail.com">Email Me</a><a href="https://linkedin.com/in/aditya-gupta-41675160">LinkedIn</a><a href="resume/Aditya_Gupta_Senior_Technical_Business_Analyst_CV_Updated.pdf">Download Resume</a></div>
-</div></section>
+    <section class="content-section" id="experience">
+      <div class="container">
+        <div class="section-heading reveal"><div class="eyebrow">Journey</div><h2>Experience built across risk and technology</h2></div>
+        <div class="timeline">
+          <article class="job reveal"><h3>Senior Technical Business Analyst</h3><div class="job-meta"><strong>UBS</strong><span>Aug 2024 – Present · Zurich</span></div><ul><li>Own requirements for Medallion-architecture applications including Model Run Config and Credit Watchlist</li><li>Defined cost analytics that helped reduce additional execution costs by over 70%</li><li>Translate FINMA and Basel III BSR into SRS; lead demos, MVP sessions and Agile 2.0 POD backlog</li></ul></article>
+          <article class="job reveal"><h3>Technical Business Analyst</h3><div class="job-meta"><strong>UBS</strong><span>Jan 2021 – Jul 2024 · London</span></div><ul><li>Created source-to-target mappings, ETL rules and reconciliation requirements for Azure migration</li><li>Led technical discovery, SQL reconciliation and UAT governance</li></ul></article>
+          <article class="job reveal"><h3>Quality Assurance Specialist, Credit Risk</h3><div class="job-meta"><strong>UBS</strong><span>Nov 2018 – Jan 2021 · Zurich</span></div><ul><li>Validated statistical credit risk models and PySpark workloads on Azure Databricks</li><li>Built Selenium regression suites and supported Jenkins/Azure DevOps quality gates</li></ul></article>
+          <article class="job reveal"><h3>Test Analyst</h3><div class="job-meta"><strong>Infosys</strong><span>Nov 2015 – Jun 2018 · Pune</span></div><ul><li>Validated BFSI and insurance backends with SQL and Toad; supported HP ALM/UFT defect governance</li></ul></article>
+          <article class="job reveal"><h3>Associate Professional, Product Test</h3><div class="job-meta"><strong>DXC Technology</strong><span>Nov 2013 – Nov 2015 · India</span></div><ul><li>Validated US Workers’ Compensation insurance requirements from SRS through test plans and SQL checks</li></ul></article>
+        </div>
+        <div class="certifications reveal" aria-label="Certifications"><span>Databricks Generative AI Fundamentals</span><span>Databricks Lakehouse Fundamentals</span><span>Azure Fundamentals AZ-900</span><span>MCP Mastery</span><span>GitHub Copilot Productivity</span><span>Tricentis Tosca AS1/AS2</span><span>ISTQB Certified Tester</span><span>Certified Business Analyst</span></div>
+      </div>
+    </section>
 
-<footer>© 2026 Aditya Gupta · Dublin, Ireland</footer>
+    <section class="content-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal"><div class="eyebrow">Get in touch</div><h2>Let’s make the next change count.</h2><p>Open to Senior Business Analyst and Technical BA opportunities in data, risk and regulatory change. Let’s talk.</p><div class="actions"><a class="button primary" href="mailto:adityagupta221290@gmail.com">Email Aditya ↗</a><a class="button" href="https://linkedin.com/in/aditya-gupta-41675160" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a><a class="button" href="Aditya_Gupta_Senior_Technical_BA_011226.pdf">Resume</a></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container"><span>© 2026 Aditya Gupta · Dublin, Ireland</span><span><a href="mailto:adityagupta221290@gmail.com">Email</a> · <a href="https://linkedin.com/in/aditya-gupta-41675160" target="_blank" rel="noopener noreferrer">LinkedIn</a></span></footer>
+
+  <script>
+    (function () {
+      const topbar = document.getElementById('topbar');
+      const updateNav = () => topbar.classList.toggle('scrolled', window.scrollY > 24);
+      updateNav();
+      window.addEventListener('scroll', updateNav, { passive: true });
+
+      const revealItems = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const observer = new IntersectionObserver((entries, currentObserver) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              currentObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealItems.forEach(item => observer.observe(item));
+      } else {
+        revealItems.forEach(item => item.classList.add('visible'));
+      }
+
+      const canvas = document.getElementById('particles');
+      const context = canvas.getContext && canvas.getContext('2d');
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!context || reduceMotion) return;
+      let width = 0, height = 0, points = [], frame;
+      const resize = () => {
+        const rect = canvas.getBoundingClientRect();
+        const ratio = Math.min(window.devicePixelRatio || 1, 1.5);
+        width = rect.width; height = rect.height;
+        canvas.width = width * ratio; canvas.height = height * ratio;
+        context.setTransform(ratio, 0, 0, ratio, 0, 0);
+        const count = Math.min(54, Math.floor(width / 24));
+        points = Array.from({ length: count }, () => ({ x: Math.random() * width, y: Math.random() * height, vx: (Math.random() - .5) * .16, vy: (Math.random() - .5) * .16 }));
+      };
+      const draw = () => {
+        context.clearRect(0, 0, width, height);
+        for (let i = 0; i < points.length; i++) {
+          const point = points[i];
+          point.x += point.vx; point.y += point.vy;
+          if (point.x < 0 || point.x > width) point.vx *= -1;
+          if (point.y < 0 || point.y > height) point.vy *= -1;
+          for (let j = i + 1; j < points.length; j++) {
+            const other = points[j];
+            const dx = point.x - other.x, dy = point.y - other.y;
+            const distance = Math.hypot(dx, dy);
+            if (distance < 125) {
+              context.strokeStyle = `rgba(102,217,239,${.12 * (1 - distance / 125)})`;
+              context.lineWidth = 1;
+              context.beginPath(); context.moveTo(point.x, point.y); context.lineTo(other.x, other.y); context.stroke();
+            }
+          }
+        }
+        frame = window.requestAnimationFrame(draw);
+      };
+      resize(); draw();
+      window.addEventListener('resize', resize, { passive: true });
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) window.cancelAnimationFrame(frame);
+        else draw();
+      });
+    })();
+  </script>
 </body>
 </html>
